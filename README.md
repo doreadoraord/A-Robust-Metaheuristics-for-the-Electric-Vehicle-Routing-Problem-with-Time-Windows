@@ -1,0 +1,2 @@
+# A-Robust-Metaheuristics-for-the-Electric-Vehicle-Routing-Problem-with-Time-Windows
+Developed a highly constrained, data-driven optimization engine to solve the NP-Hard Electric Vehicle Routing Problem with Time Windows (EVRPTW). This project introduces strict distance-based energy depletion mechanics and automated spatial alias resolution, overcoming the limitations of traditional Euclidean-based routing algorithms.
